@@ -45,7 +45,7 @@ const Register = () => {
     }
 
     try {
-      const response = await axios.post('http://localhost:5000/users', {
+      const response = await axios.post('https://child-care-mate-production.up.railway.app/users', {
         name,
         email,
         password,

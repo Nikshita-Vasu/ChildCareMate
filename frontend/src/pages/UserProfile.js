@@ -28,7 +28,7 @@ const UserProfile = () => {
 
     try {
       const response = await axios.post(
-        'http://localhost:5000/caretaker',
+        'https://child-care-mate-production.up.railway.app/caretaker',
         caretakerData,
         {
           headers: {

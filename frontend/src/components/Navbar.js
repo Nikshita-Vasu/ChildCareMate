@@ -54,7 +54,7 @@ const Navbar = ({ onLogout, isLoggedIn }) => {
   const getUser = () => {
     const token = localStorage.getItem('jwtToken');
     axios
-      .get('http://localhost:5000/user', {
+      .get('https://child-care-mate-production.up.railway.app/user', {
         headers: {
           Authorization: `Bearer ${token}`,
         },

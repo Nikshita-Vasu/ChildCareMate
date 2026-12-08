@@ -32,7 +32,7 @@ const MilestoneTracker = () => {
     }
 
     axios
-      .get(`http://localhost:5000/children/${user.id}`, {
+      .get(`https://child-care-mate-production.up.railway.app/children/${user.id}`, {
         headers: { Authorization: `Bearer ${localStorage.getItem("jwtToken")}` },
       })
       .then((response) => {
@@ -45,7 +45,7 @@ const MilestoneTracker = () => {
         const childData = response.data[0];
         setChild(childData);
 
-        return axios.get(`http://localhost:5000/milestones/child/${childData.child_id}`, {
+        return axios.get(`https://child-care-mate-production.up.railway.app/milestones/child/${childData.child_id}`, {
           headers: { Authorization: `Bearer ${localStorage.getItem("jwtToken")}` },
         });
       })

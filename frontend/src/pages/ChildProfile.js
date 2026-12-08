@@ -38,7 +38,7 @@ const ChildProfile = () => {
 
     try {
       const response = await axios.post(
-        'http://localhost:5000/children',
+        'https://child-care-mate-production.up.railway.app/children',
         childData,
         {
           headers: {

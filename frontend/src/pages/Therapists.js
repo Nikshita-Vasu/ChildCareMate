@@ -18,7 +18,7 @@ const Therapists = ({ userLocation }) => {
     console.log(`📡 Fetching therapists for: ${userLocation.lat}, ${userLocation.lon}`);
 
     setIsLoading(true);
-    fetch(`http://localhost:5000/therapists?lat=${userLocation.lat}&lon=${userLocation.lon}`)
+    fetch(`https://child-care-mate-production.up.railway.app/therapists?lat=${userLocation.lat}&lon=${userLocation.lon}`)
       .then(res => res.json())
       .then(data => {
         console.log("✅ Therapists fetched:", data);
